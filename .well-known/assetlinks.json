@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.uflmedtracker.twa",
+      "sha256_cert_fingerprints": [
+        "6E:67:DE:D7:BF:97:42:C3:44:84:B2:78:D0:F8:21:04:98:3A:FF:2D:96:0A:AB:20:F1:7D:FD:F1:A0:81:70:40",
+        "13:63:9A:25:89:CF:A2:F4:E1:56:6C:29:DE:69:12:BE:79:0B:BA:BD:83:6E:51:D2:76:24:DE:E8:65:3A:63:57",
+        "DD:A7:39:1D:67:4B:31:EB:A4:FE:7D:A5:7F:46:A9:D0:5A:21:C1:59:D4:D4:3B:1A:5F:68:E1:3E:D7:5D:07:2E"
+      ]
+    }
+  }
+]

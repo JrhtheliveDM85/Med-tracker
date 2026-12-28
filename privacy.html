@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Med Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="icon-512.png">
+  <meta name="theme-color" content="#58735f">
+  <style>
+    :root {
+      --bg-page: #f7f5f0;
+      --card-bg: #ffffff;
+      --card-border: #e6e2d8;
+      --text-main: #2b302c;
+      --text-muted: #596059;
+      --accent: #58735f;
+      --accent-hover: #48614f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Atkinson Hyperlegible", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      width: 100%;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 2.5rem;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 1rem;
+      padding: 1.15rem 1.1rem 1.35rem;
+    }
+    h1 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 0.35rem; }
+    h2 { font-size: 1.05rem; margin: 1.15rem 0 0.4rem; }
+    p, li { font-size: 1rem; }
+    p { margin: 0.55rem 0; }
+    .muted { color: var(--text-muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0.9rem 0 0.2rem;
+    }
+    button, .back-link {
+      min-height: 44px;
+      padding: 0.55rem 0.9rem;
+      border-radius: 0.75rem;
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      color: var(--accent);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #listenBtn {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    #listenBtn:hover, .back-link:hover { background: var(--accent-hover); color: #ffffff; }
+    button:focus, .back-link:focus, a:focus {
+      outline: 3px solid #58735f;
+      outline-offset: 2px;
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2rem; margin: 0.4rem 0 0.6rem; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="muted"><a class="back-link" href="./">Back to Med Tracker</a></p>
+    <article class="card" id="privacyContent">
+      <h1>Privacy Policy</h1>
+      <p class="muted">Med Tracker, published by UnityForge Labs</p>
+      <p class="muted">Effective date: 28 December 2026</p>
+
+      <div class="toolbar" role="group" aria-label="Read this privacy policy aloud">
+        <button type="button" id="listenBtn">Listen</button>
+        <button type="button" id="pauseBtn">Pause</button>
+        <button type="button" id="stopBtn">Stop</button>
+      </div>
+      <p id="listenStatus" class="muted" role="status" aria-live="polite">Tap Listen to hear this page.</p>
+
+      <h2>What this app is</h2>
+      <p>Med Tracker is a personal medication dose tracker. This is not medical advice, and it does not replace your doctor or your own judgement.</p>
+
+      <h2>Your dose log stays on your device</h2>
+      <p>Your dose log and settings stay in this browser, on your device. There is no account, and UnityForge Labs does not receive your dose history. You can export a backup file you keep. Clearing browser data, or using a different browser or device, will start you with an empty log unless you import that backup.</p>
+
+      <h2>Outside services</h2>
+      <p>The web preview does load fonts and scripts from outside services for look and feel. The app does not send your dose log to those services.</p>
+      <p>Those outside services are:</p>
+      <ul>
+        <li>Tailwind CSS, loaded from cdn.tailwindcss.com, for page layout.</li>
+        <li>canvas-confetti, loaded from cdn.jsdelivr.net, for the optional celebration animation.</li>
+        <li>Google Fonts, loaded from fonts.googleapis.com and fonts.gstatic.com, for the Atkinson Hyperlegible typeface.</li>
+        <li>OpenDyslexic, loaded from cdn.jsdelivr.net, for the optional dyslexia-friendly typeface.</li>
+      </ul>
+      <p>The site is hosted on Vercel. Vercel delivers the pages to your browser. UnityForge Labs does not use that hosting to collect your dose log.</p>
+
+      <h2>What we do not do</h2>
+      <p>There are no user accounts. There are no ads. There is no analytics tracking in this app. The app does not sell personal information. The app does not ask for your location, contacts, camera, or microphone.</p>
+
+      <h2>Notifications</h2>
+      <p>If you turn on phone notifications, the browser or Android asks for notification permission. That permission is used only to show the optional 30-minute heads-up reminder on this device. The reminder is scheduled on your device. It is not sent through a UnityForge Labs server.</p>
+
+      <h2>Backup files</h2>
+      <p>Export saves a JSON file on your device. Restore reads a JSON file you choose. Those files stay with you unless you share them yourself.</p>
+
+      <h2>Children</h2>
+      <p>This app is a personal tracker for the person using the device. It is not directed at children, and it does not knowingly collect personal information from children.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new wording will be posted on this page with a new effective date.</p>
+
+      <h2>Contact</h2>
+      <p>Publisher: UnityForge Labs</p>
+      <p>Email: <a href="mailto:jrae85@unityforgelabs.org">jrae85@unityforgelabs.org</a></p>
+    </article>
+  </main>
+  <script>
+    const listenBtn = document.getElementById("listenBtn");
+    const pauseBtn = document.getElementById("pauseBtn");
+    const stopBtn = document.getElementById("stopBtn");
+    const statusEl = document.getElementById("listenStatus");
+
+    function pageText() {
+      const article = document.getElementById("privacyContent");
+      const clone = article.cloneNode(true);
+      clone.querySelector(".toolbar")?.remove();
+      clone.querySelector("#listenStatus")?.remove();
+      return clone.innerText.replace(/\s+/g, " ").trim();
+    }
+
+    function setStatus(text) {
+      statusEl.textContent = text;
+    }
+
+    function stopReading() {
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      setStatus("Stopped.");
+    }
+
+    listenBtn.addEventListener("click", () => {
+      if (!("speechSynthesis" in window)) {
+        setStatus("Read-aloud is not supported in this browser.");
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(pageText());
+      utter.rate = 1.0;
+      utter.onend = () => setStatus("Finished reading.");
+      utter.onerror = () => setStatus("Read-aloud stopped.");
+      window.speechSynthesis.speak(utter);
+      setStatus("Reading this page aloud.");
+    });
+
+    pauseBtn.addEventListener("click", () => {
+      if (!("speechSynthesis" in window)) return;
+      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+        window.speechSynthesis.pause();
+        setStatus("Paused.");
+      } else if (window.speechSynthesis.paused) {
+        window.speechSynthesis.resume();
+        setStatus("Reading this page aloud.");
+      }
+    });
+
+    stopBtn.addEventListener("click", stopReading);
+  </script>
+</body>
+</html>
